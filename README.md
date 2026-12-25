@@ -43,6 +43,12 @@ npm run build
 npm run preview
 ```
 
+## Versão Godot 4 (GDScript)
+O repositório também inclui uma implementação completa para **Godot 4.3+** na pasta [`godot/`](./godot):
+1. Abra o Godot 4.3+ e clique em **Importar**.
+2. Selecione `godot/project.godot`.
+3. Pressione **F5** para jogar (tudo procedural, sem dependências externas de assets).
+
 ## Estrutura do projeto
 ```
 src/

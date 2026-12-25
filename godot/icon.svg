@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="16" fill="#1a110b"/>
+  <rect x="8" y="8" width="112" height="112" rx="10" fill="none" stroke="#f0b842" stroke-width="5"/>
+  <!-- Sol do sertao -->
+  <circle cx="64" cy="70" r="36" fill="#b84b2c"/>
+  <circle cx="64" cy="70" r="24" fill="#f0b842"/>
+  <!-- Chapeu de meia-lua -->
+  <path d="M18 76 Q64 26 110 76 L98 86 Q64 60 30 86 Z" fill="#5c361c" stroke="#1a110b" stroke-width="5"/>
+  <path d="M30 80 L98 80 L106 88 L22 88 Z" fill="#8a542d" stroke="#1a110b" stroke-width="4"/>
+  <!-- Estrela de couro -->
+  <polygon points="64,46 68,58 80,58 70,66 74,78 64,70 54,78 58,66 48,58 60,58" fill="#fff7d6" stroke="#1a110b" stroke-width="2"/>
+</svg>
