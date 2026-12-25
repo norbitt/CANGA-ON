@@ -1,0 +1,17 @@
+{
+  "name": "cangacon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CANGAÇON — Ação 2D em pixel art 8-bit no Sertão Nordestino de 1938",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
